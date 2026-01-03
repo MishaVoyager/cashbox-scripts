@@ -1,0 +1,14 @@
+kmk_hotkeys.exe
+venv/
+__pycache__/*
+.vscode__/
+.vscode*
+*.pyc
+*.bak
+*.png
+launch.json
+data.json
+.idea*
+*build/
+*dist/
+*.spec

@@ -1,0 +1,14 @@
+include:
+  - project: idevops/ci-templates
+    file: all.yaml
+
+stages:
+  - test
+
+'Run tests':
+  image: docker-proxy.kontur.host/python:3.11.0-slim
+  stage: test
+  script:
+    - cd ManualTestsHelper
+    - pip install -r requirements.txt
+    - python -m pytest
